@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio — Rafitra Zainabi Akhifa</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="page-border"></div>
+
+<!-- ══ SIDEBAR ══ -->
+<aside class="sidebar">
+  <a class="sidebar-logo" href="#home">RZA<span>.</span></a>
+  <p class="sidebar-tagline">Frontend Dev</p>
+
+  <div class="sidebar-photo-wrap">
+    <div class="spin-ring">
+      <div class="spin-inner">
+        <img class="sidebar-photo"
+             src="img/IMG-20260604-WA0004.jpg"
+             alt="Foto Rafitra"
+             id="sidebarPhoto"
+             onerror="this.style.display='none';document.getElementById('sidebarAvatar').style.display='flex';">
+        <div class="sidebar-avatar" id="sidebarAvatar" style="display:none;">RZ</div>
+      </div>
+    </div>
+    <div class="online-dot"></div>
+  </div>
+
+  <div class="sidebar-divider"></div>
+
+  <ul class="sidebar-nav">
+    <li><a href="#home"    class="active"><span class="nav-icon">🏠</span> Home</a></li>
+    <li><a href="#about"              ><span class="nav-icon">👤</span> Tentang</a></li>
+    <li><a href="#skills"             ><span class="nav-icon">⚡</span> Skill</a></li>
+    <li><a href="#contact"            ><span class="nav-icon">✉️</span> Kontak</a></li>
+  </ul>
+
+  <div class="sidebar-socials">
+    <a class="social-btn" href="https://www.tiktok.com/@rfitraaaa?_r=1&_t=ZS96uvi0PZdQX" title="TikTok">🎵</a>
+    <a class="social-btn" href="https://www.instagram.com/rafitraznb?utm_source=&YWdkamF1dnVsOGR3" title="Instagram">📸</a>
+  </div>
+</aside>
+
+<!-- ══ MAIN ══ -->
+<main class="main">
+
+  <!-- HOME -->
+  <section id="home">
+    <div class="hero-badge">Tersedia untuk Proyek Baru</div>
+    <h1 class="hero-name">Rafitra<br><em>Zainabi Akhifa</em></h1>
+    <p class="hero-desc">Membangun antarmuka web yang cepat, elegan, dan interaktif — dari HTML semantis hingga JavaScript yang hidup.</p>
+    <div class="hero-cta">
+      <a href="#skills" class="btn-primary">Lihat Skill ⚡</a>
+      <a href="#contact" class="btn-outline">Hubungi Saya</a>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <p class="section-label">Tentang Saya</p>
+    <h2 class="section-title">Kode yang <em>bersih</em>,<br>desain yang berbicara.</h2>
+    <div class="about-grid">
+
+      <!-- Left: bio + badges -->
+      <div class="about-text">
+        <p>Saya adalah seorang frontend developer dengan lebih dari 5 tahun pengalaman merancang dan membangun antarmuka digital yang intuitif, performan, dan estetis.</p>
+        <p>Spesialisasi saya adalah mengubah desain menjadi kode — memastikan setiap halaman terasa responsif, aksesibel, dan menyenangkan untuk digunakan di berbagai perangkat.</p>
+        <div class="about-badges">
+          <span class="badge">HTML5</span>
+          <span class="badge">CSS3</span>
+          <span class="badge">JavaScript ES6+</span>
+          <span class="badge">Responsive Design</span>
+          <span class="badge">Figma</span>
+          <span class="badge">Git</span>
+          <span class="badge">UI/UX</span>
+        </div>
+      </div>
+
+      <!-- Card 1: Landing Page -->
+          <div class="code-preview" style="display: flex; flex-direction: column;">
+            <div class="browser-bar">
+              <div class="browser-dots"><span></span><span></span><span></span></div>
+              <div class="browser-url">landing-page.html</div>
+            </div>
+            <!-- Bagian Screen Foto (Dipaksa Full Tinggi & Lebar) -->
+            <div class="code-screen preview-landing" style="padding: 0 !important; margin: 0 !important; height: 180px; width: 100%; overflow: hidden; display: block;">
+              <img src="img/Document and 18 more pages - Profile 1 - Microsoft​ Edge 4_22_2026 2_57_21 PM.png" alt="Preview" style="width: 100%; height: 100%; object-fit: cover; object-position: top; display: block;">
+            </div>
+            <div class="code-label">
+              <span class="code-label-name">Landing Page</span>
+              <div class="code-label-tech">
+                <span class="tech-pill">HTML</span><span class="tech-pill">CSS</span>
+              </div>
+            </div>
+            <div class="preview-overlay"><span>Preview</span></div>
+          </div>
+
+      
+          <!-- SKILLS -->
+  <section id="skills">
+    <p class="section-label">Keahlian Teknis</p>
+    <h2 class="section-title">Tiga pilar utama<br>yang saya <em>kuasai</em>.</h2>
+    <p class="skills-intro">Saya membangun web dari fondasi yang kuat: markup semantis, styling responsif, dan logika interaktif — semuanya ditulis dengan presisi.</p>
+    <div class="skill-cards">
+
+      <div class="skill-card html" data-progress="90">
+        <span class="skill-icon">🟧</span>
+        <h3 class="skill-name">HTML5</h3>
+        <p class="skill-desc">Struktur semantis yang bersih, aksesibel, dan ramah mesin pencari. Markup yang bermakna — bukan sekadar div.</p>
+        <div class="skill-level-header">
+          <span class="skill-level-label">Penguasaan</span>
+          <span class="skill-level-pct">90%</span>
+        </div>
+        <div class="bar-track"><div class="bar-fill"></div></div>
+        <div class="skill-topics">
+          <span class="skill-topic">Semantic HTML</span><span class="skill-topic">Forms & Validasi</span>
+          <span class="skill-topic">SEO Markup</span><span class="skill-topic">Aksesibilitas</span>
+          <span class="skill-topic">Meta Tags</span><span class="skill-topic">Canvas API</span>
+        </div>
+      </div>
+
+      <div class="skill-card css" data-progress="88">
+        <span class="skill-icon">🟦</span>
+        <h3 class="skill-name">CSS3</h3>
+        <p class="skill-desc">Dari Flexbox ke Grid, dari transisi halus ke animasi kompleks. Tampilan yang hidup di semua ukuran layar.</p>
+        <div class="skill-level-header">
+          <span class="skill-level-label">Penguasaan</span>
+          <span class="skill-level-pct">88%</span>
+        </div>
+        <div class="bar-track"><div class="bar-fill"></div></div>
+        <div class="skill-topics">
+          <span class="skill-topic">Flexbox & Grid</span><span class="skill-topic">Animasi</span>
+          <span class="skill-topic">Responsive Design</span><span class="skill-topic">CSS Variables</span>
+          <span class="skill-topic">Media Queries</span><span class="skill-topic">Pseudo-elements</span>
+        </div>
+      </div>
+
+      <div class="skill-card js" data-progress="82">
+        <span class="skill-icon">🟨</span>
+        <h3 class="skill-name">JavaScript</h3>
+        <p class="skill-desc">Logika interaktif, manipulasi DOM, fetch API hingga animasi berbasis event. Website statis menjadi pengalaman yang hidup.</p>
+        <div class="skill-level-header">
+          <span class="skill-level-label">Penguasaan</span>
+          <span class="skill-level-pct">82%</span>
+        </div>
+        <div class="bar-track"><div class="bar-fill"></div></div>
+        <div class="skill-topics">
+          <span class="skill-topic">DOM Manipulation</span><span class="skill-topic">ES6+ Syntax</span>
+          <span class="skill-topic">Fetch / Async</span><span class="skill-topic">Event Handling</span>
+          <span class="skill-topic">Local Storage</span><span class="skill-topic">Form Validation</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="contact-inner">
+      <p class="section-label">Hubungi Saya</p>
+      <h2 class="section-title">Punya proyek<br><em>menarik?</em></h2>
+      <p class="contact-sub">Ceritakan ide Anda. Rafitra siap membantu mewujudkannya dengan kode terbaik.</p>
+
+      <form class="contact-form" id="contactForm" novalidate>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Nama Lengkap *</label>
+            <input type="text" id="name" placeholder="Budi Santoso">
+            <span class="field-error" id="nameError">Nama tidak boleh kosong</span>
+          </div>
+          <div class="form-group">
+            <label for="email">Email *</label>
+            <input type="email" id="email" placeholder="budi@email.com">
+            <span class="field-error" id="emailError">Masukkan email yang valid</span>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="subject">Subjek</label>
+          <input type="text" id="subject" placeholder="Kolaborasi / Pertanyaan / Lainnya...">
+        </div>
+        <div class="form-group">
+          <label for="message">Pesan *</label>
+          <textarea id="message" placeholder="Ceritakan detail proyek atau pertanyaan Anda..."></textarea>
+          <span class="field-error" id="messageError">Pesan tidak boleh kosong</span>
+        </div>
+        <button type="submit" class="btn-send">🚀 &nbsp;Kirim Pesan</button>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p>© 2026 <span>Rafitra Zainabi Akhifa</span> · Dibuat dengan HTML, CSS & JS ❤ </p>
+</footer>
+
+<!-- SUCCESS POPUP -->
+<div class="overlay" id="overlay">
+  <div class="popup">
+    <div class="popup-glow"></div>
+    <div class="confetti" id="confetti"></div>
+    <button class="popup-close" onclick="closePopup()">✕</button>
+    <span class="popup-icon">🎉</span>
+    <h2 class="popup-title">Pesan Terkirim!</h2>
+    <p class="popup-text">
+      Terima kasih, <span class="popup-name" id="popupName"></span>!<br>
+      Pesan Anda berhasil diterima. Rafitra akan membalas ke<br>
+      <span class="popup-name" id="popupEmail"></span><br>
+      dalam waktu 1–2 hari kerja.
+    </p>
+    <button class="btn-popup" onclick="closePopup()">Tutup</button>
+  </div>
+</div>
+
+<!-- Hubungkan file JavaScript Anda di sini dengan benar -->
+<script src="scrift.js"></script>>
+</body>
+</html>
